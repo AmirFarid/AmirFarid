@@ -1,37 +1,37 @@
 # Amir M. M. Farid
 
-I am a Computer Science Ph.D. student at Michigan Technological University working on security, privacy, and safety for connected systems.
+I am a Computer Science graduate student at Michigan Technological University working on secure and reliable decentralized systems.
 
-My research interests lie in **AI/ML-assisted security, privacy, and safety for connected systems**, especially IoT, embedded, edge, and distributed environments. My work combines systems-building, security analysis, trusted hardware, distributed storage, and emerging LLM-based methods for detecting and mitigating malicious behavior in real-world connected infrastructures.
-
-## Research Interests
-
-* AI/ML-assisted security
-* Security, privacy, and safety for connected systems
-* IoT, embedded, and edge security
-* Distributed systems and decentralized storage
-* Trusted hardware and trusted execution environments
-* LLM-based detection of malicious or unsafe behavior
-* Storage-layer security and reliability
+My research focuses on designing decentralized infrastructures that can maintain security, privacy, availability, and recoverability when parts of the system are faulty, untrusted, or adversarial. I am interested in how distributed components interact across storage, computation, inference, edge/IoT environments, and partially trusted infrastructure, and how we can design mechanisms that make these systems more dependable in practical deployments.
 
 ## Current Research Direction
 
-I am currently working on secure and reliable decentralized storage systems, with a focus on trusted-hardware-assisted designs, erasure/network coding, self-repair mechanisms, and file-system/FTL-aware security.
+I am currently working on decentralized systems that integrate trusted hardware, erasure and network coding, storage-layer mechanisms, and distributed repair techniques to improve security and reliability without relying on fully trusted infrastructure.
 
-I am also interested in how LLMs and AI agents can be used to detect, reason about, and mitigate malicious behavior in connected infrastructures.
+I am also interested in decentralized inference and how AI/LLM-assisted techniques can be used to detect, analyze, and mitigate malicious behavior in distributed and connected environments.
+
+## Core Interests
+
+* Security, privacy, and safety for decentralized systems
+* Decentralized storage and distributed repair
+* Decentralized inference and AI-assisted security
+* Edge, IoT, and connected infrastructure security
+* Trusted hardware and trusted execution environments
+* Post-quantum-aware decentralized system design
 
 ## Technical Areas
 
-`C/C++` · `Python` · `Linux` · `Systems Security` · `Distributed Systems` · `IoT Security` · `Embedded Systems` · `Trusted Hardware` · `SGX` · `SEV` · `TDX` · `Storage Systems` · `LLMs`
+C/C++ · Python · Linux · Systems Security · Distributed Systems · Decentralized Systems · Storage Systems · Edge/IoT Security · Trusted Hardware · SGX · SEV · TDX · Erasure Coding · Network Coding · LLMs
 
 ## Selected Projects
 
-* **Trusted-hardware-assisted decentralized storage**
-* **Erasure-coded and network-coded storage repair**
-* **FTL-aware authenticated write mechanisms**
-* **AI/ML-assisted security for connected and distributed systems**
+* Trusted-hardware-assisted decentralized storage
+* Erasure-coded and network-coded distributed repair
+* File-system/FTL-aware authenticated write mechanisms
+* AI/LLM-assisted security analysis for decentralized infrastructures
+* Secure and reliable mechanisms for decentralized connected systems
 
 ## Links
 
-* Personal website: [https://AmirFarid.net](https://amirfarid.net/)
-* GitHub: [https://github.com/AmirFarid](https://github.com/AmirFarid)
+* Personal website: [AmirFarid.net](https://AmirFarid.net)
+* GitHub: [github.com/AmirFarid](https://github.com/AmirFarid)
