@@ -1,5 +1,3 @@
-# Amir M. M. Farid
-
 I am a Computer Science graduate student at Michigan Technological University. I work on secure and trustworthy decentralized systems, with a focus on storage, trusted hardware, verification, and partially trusted infrastructure.
 
 ## Current Research Focus
