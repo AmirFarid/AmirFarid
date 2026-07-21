@@ -1,31 +1,14 @@
-I am a Computer Science graduate student at Michigan Technological University. I work on secure and trustworthy decentralized systems, with a focus on storage, trusted hardware, verification, and partially trusted infrastructure.
+# Amir M. M. Farid
 
-## Current Research Focus
+Graduate student in Computer Science at Michigan Technological University.
 
-My current research focuses on secure decentralized storage and infrastructure. I work on trusted-hardware-assisted systems, erasure/network coding, authenticated writes, and mechanisms for integrity, availability, and recovery in partially trusted environments.
+I work on **secure and trustworthy decentralized systems**, with interests in decentralized storage, trusted hardware, distributed verification, and the broader direction of **trustworthy decentralized intelligence**.
 
-I am also interested in how this foundation can support trustworthy decentralized intelligence, including distributed inference, provenance, verification, and coordination among untrusted or heterogeneous nodes.
+---
 
-## Core Interests
+### Find me online
 
-* Secure decentralized systems
-* Distributed storage and repair
-* Trusted hardware and trusted execution environments
-* Integrity, availability, and recovery
-* Distributed verification
-* Privacy-preserving and verifiable computation
-* Decentralized inference and intelligent agents
-
-## Skills
-
-**Systems:** C/C++, Linux, storage systems, distributed systems
-
-**Security:** systems security, trusted hardware, authentication, integrity verification
-
-**AI/ML direction:** LLM security, decentralized inference, AI-assisted security analysis
-
-**Tools:** Python, Git, Make, shell scripting
-
-## Links
-
-Website: [AmirFarid.net](https://AmirFarid.net)
+[![Website](https://img.shields.io/badge/Website-amirfarid.net-0A66C2?style=for-the-badge)](https://amirfarid.net)
+[![X](https://img.shields.io/badge/X%20%2F%20Twitter-Follow-black?style=for-the-badge&logo=x)](YOUR_TWITTER_LINK)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](YOUR_GOOGLE_SCHOLAR_LINK)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_LINK)
